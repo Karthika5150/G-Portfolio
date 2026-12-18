@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Airmail envelope with marigold seal illustration">
+  <rect width="240" height="240" rx="36" fill="#f2a516"/>
+  <g transform="translate(24 44)">
+    <!-- Envelope base -->
+    <rect x="6" y="18" width="180" height="122" rx="16" fill="#fff8ec" stroke="#2a0408" stroke-width="5"/>
+    <!-- Stripes along edge -->
+    <path d="M18 18h18l-8 10H10zM50 18h18l-8 10H42zM82 18h18l-8 10H74zM114 18h18l-8 10h-18zM146 18h18l-8 10h-18z" fill="#e0531f"/>
+    <!-- Flap -->
+    <path d="M12 30l84 62 84-62" fill="#fbf1e0" stroke="#2a0408" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M12 132l58-46M180 132l-58-46" stroke="#2a0408" stroke-width="4" stroke-linecap="round"/>
+    <!-- Marigold stamp seal -->
+    <circle cx="96" cy="90" r="22" fill="#4d050c" stroke="#2a0408" stroke-width="4"/>
+    <circle cx="96" cy="90" r="13" fill="#f2a516"/>
+    <circle cx="96" cy="90" r="5" fill="#4d050c"/>
+  </g>
+</svg>

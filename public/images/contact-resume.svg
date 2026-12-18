@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Portfolio and resume folder illustration">
+  <rect width="240" height="240" rx="36" fill="#f4c9b8"/>
+  <g transform="translate(36 26)">
+    <!-- Document page -->
+    <rect x="20" y="10" width="128" height="164" rx="14" fill="#fff8ec" stroke="#2a0408" stroke-width="5"/>
+    <!-- Header block -->
+    <rect x="38" y="30" width="40" height="40" rx="10" fill="#f2a516" stroke="#2a0408" stroke-width="3.5"/>
+    <circle cx="58" cy="46" r="7" fill="#4d050c"/>
+    <path d="M46 64c2-7 22-7 24 0" fill="#4d050c"/>
+    <line x1="90" y1="38" x2="132" y2="38" stroke="#4d050c" stroke-width="5" stroke-linecap="round"/>
+    <line x1="90" y1="54" x2="124" y2="54" stroke="#2a0408" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+    <!-- Body lines -->
+    <line x1="38" y1="92" x2="130" y2="92" stroke="#2a0408" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="38" y1="112" x2="116" y2="112" stroke="#2a0408" stroke-opacity="0.45" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="38" y1="132" x2="126" y2="132" stroke="#2a0408" stroke-opacity="0.45" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Ribbon stamp -->
+    <circle cx="122" cy="148" r="22" fill="#4d050c" stroke="#2a0408" stroke-width="4"/>
+    <path d="M122 135l3.8 7.6 8.4 1.2-6.1 5.9 1.4 8.4-7.5-3.9-7.5 3.9 1.4-8.4-6.1-5.9 8.4-1.2z" fill="#f2a516"/>
+  </g>
+</svg>

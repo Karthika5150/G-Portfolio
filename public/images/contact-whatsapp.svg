@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Retro chat bubble and phone illustration">
+  <rect width="240" height="240" rx="36" fill="#3f6b3a"/>
+  <g transform="translate(26 30)">
+    <path d="M94 14C46 14 10 46 10 86c0 17 7 33 19 46l-10 34 37-13c12 5 25 8 38 8 48 0 84-32 84-75S142 14 94 14z" fill="#fff8ec" stroke="#2a0408" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Phone handset inside bubble -->
+    <path d="M67 57c4-4 11-4 15 1l9 12c3 4 3 10-1 14l-5 5c5 11 14 20 25 25l5-5c4-4 10-4 14-1l12 9c5 4 5 11 1 15l-7 7c-7 7-18 8-28 3-24-11-44-31-55-55-5-10-4-21 3-28l7-7z" fill="#f2a516" stroke="#2a0408" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+</svg>
